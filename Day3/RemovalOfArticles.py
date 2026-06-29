@@ -1,0 +1,8 @@
+text=input("Enter story:")
+text=text.replace("The"," ")
+text=text.replace("the"," ")
+text=text.replace("An"," ")
+text=text.replace("an"," ")
+text=text.replace("A"," ")
+text=text.replace("a"," ")
+print(text)
